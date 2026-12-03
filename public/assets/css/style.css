@@ -1,0 +1,79 @@
+:root {
+    --coffee: #4b2e1e;
+    --coffee-dark: #2f1d13;
+    --cream: #f8f1e7;
+    --accent: #c68b59;
+}
+
+body {
+    background-color: var(--cream);
+    color: #3b2a20;
+}
+
+.navbar-ruang {
+    background-color: var(--coffee-dark);
+}
+
+.navbar-ruang .navbar-brand {
+    color: var(--accent);
+    letter-spacing: 1px;
+}
+
+.navbar-ruang .nav-link {
+    color: #e8d9c5;
+}
+
+.navbar-ruang .nav-link:hover,
+.navbar-ruang .nav-link.active {
+    color: var(--accent);
+}
+
+.btn-coffee {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.btn-coffee:hover {
+    background-color: var(--coffee);
+    border-color: var(--coffee);
+    color: #fff;
+}
+
+.page-header {
+    background-color: var(--coffee);
+    color: var(--cream);
+    padding: 60px 0;
+}
+
+.menu-card {
+    border: 0;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(75, 46, 30, 0.18) !important;
+}
+
+.menu-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.menu-price {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.badge-coffee {
+    background-color: var(--coffee);
+}
+
+footer.site-footer {
+    background-color: var(--coffee-dark);
+    color: #e8d9c5;
+}
